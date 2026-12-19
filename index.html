@@ -12,19 +12,30 @@
     <header>
         <h1>Welcome to My Website</h1>
         <p>My First HTML and CSS Project</p>
+
+        <button id="menuToggle" type="button" aria-expanded="false">
+            ☰ Menu
+        </button>
+
+        <nav id="siteMenu" class="hidden">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
 
     <main>
-        <h2>About My Website</h2>
+        <h2 id="about">About My Website</h2>
+
         <p>
             This is my first website created using HTML and CSS.
             I am learning web development step by step.
         </p>
-        
+
         <button id="changeBtn">Click Me</button>
     </main>
 
-    <footer>
+    <footer id="contact">
         <p>Created by Me | 2026 - Updated</p>
     </footer>
 

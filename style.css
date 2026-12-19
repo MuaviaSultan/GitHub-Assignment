@@ -35,3 +35,32 @@ footer {
     color: white;
     padding: 20px;
 }
+#menuToggle {
+    background-color: white;
+    color: #1e3a5f;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#siteMenu {
+    margin-top: 15px;
+}
+
+#siteMenu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+#siteMenu a:hover {
+    background-color: #31577f;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none;
+}
